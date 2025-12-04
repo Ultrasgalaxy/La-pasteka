@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Pasteka - Fast Food</title>
+  <link rel="stylesheet" href="cssAP/AP2.css">
+
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-container">
+    <a href="AP2.html" class="brand" aria-label="La Pasteka - Página de inicio">
+      <img src="imagenes/logo.jpg" alt="Logo de La Pasteka" class="logo">
+      <div class="brand-text">
+        <h1>LA PASTEKA</h1>
+        <p class="tagline">Fast Food de Pastas Frescas</p>
+      </div>
+    </a>
+
+    <nav class="nav" role="navigation" aria-label="Menú principal">
+
+      <ul id="mainMenu" class="nav-list">
+        <li><a href="AP2.html">Inicio</a></li>
+        <li><a href="AP2.html#menu">Menú</a></li>
+        <li><a href="AP2promo1.html">Promociones</a></li>
+        <li><a href="promolunch.html">Lunch</a></li>
+        <li><a href="entregadpedido.html">Pedidos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="inicio" class="hero" role="region" aria-label="Presentación principal">
+  <div class="hero-content">
+    <h2>Sabores que te harán volver</h2>
+    <p>Pastas frescas preparadas al instante con ingredientes 100% naturales.</p>
+    <a href="#menu" class="btn" aria-label="Ir al menú principal">Ver Menú</a>
+  </div>
+</section>
+
+
+<section id="menu" class="menu-section" role="region" aria-label="Menú principal de platos">
+  <h2 class="section-title">Nuestro Menú</h2>
+
+  <div class="menu-grid">
+
+    <!-- PLATO 1 -->
+    <div class="item">
+      <img src="imagenes/bolo.jpg" alt="Spaghetti Bolognesa con salsa de tomate y carne" loading="lazy" width="400" height="250">
+      <h3>Spaghetti Bolognesa</h3>
+      <p>Salsa de tomate natural con carne molida y especias italianas.</p>
+      <button class="btn agregar" data-plato="Spaghetti Bolognesa" data-precio="14.90" aria-label="Agregar Spaghetti Bolognesa al carrito por 14.90 soles">Agregar S/14.90</button>
+    </div>
+
+    <!-- PLATO 2 --> 
+    <div class="item">
+        <img src="imagenes/alfredo.jpg" alt="Fettuccine Alfredo">
+        <h3>Fettuccine Alfredo</h3>
+        <p>Cremosa salsa blanca con pollo y parmesano.</p>
+        <button class="btn agregar" data-plato="Fettuccine Alfredo" data-precio="14.90">Agregar S/14.90</button>
+      </div>
+
+    <!-- PLATO 3 -->
+    <div class="item">
+        <img src="imagenes/1.jpg" alt="Al Pesto">
+        <h3>Al Pesto</h3>
+        <p>Aromatica Salsa al Pesto con albahaca, aceite de oliva y sal.</p>
+        <button class="btn agregar" data-plato="Al Pesto" data-precio="16.90">Agregar S/16.90</button>
+      </div>
+
+    <!-- PLATO 4 -->
+    <div class="item">
+        <img src="imagenes/champi.jpg" alt="La ChampTeka">
+        <h3>La ChampTeka</h3>
+        <p>Salsa especial con champiñones y piña.</p>
+        <button class="btn agregar" data-plato="La ChampTeka" data-precio="16.90">Agregar S/16.90</button>
+      </div>
+
+    <!-- PLATO 5 -->
+    <div class="item">
+        <img src="imagenes/huancaina.jpg" alt="Spaghetti a la Huancaína">
+        <h3>Spaghetti a la Huancaína</h3>
+        <p>Fusión peruana con salsa de ají amarillo.</p>
+        <button class="btn agregar" data-plato="Spaghetti a la Huancaína" data-precio="14.90">Agregar S/14.90</button>
+      </div>
+
+    <!-- PLATO 6 -->
+      <div class="item">
+        <img src="imagenes/chesse.jpg" alt="Mac chesse">
+        <h3>Mac chesse</h3>
+        <p>Salsa de quesos fundido con tocino y queso parmesano.</p>
+        <button class="btn agregar" data-plato="Mac chesse" data-precio="18.90">Agregar S/18.90</button>
+      </div>
+
+      <div class="item">
+        <img src="imagenes/mosteka.jpg" alt="La Mosteka">
+        <h3>La Mosteka</h3>
+        <p>Salsa de mostaza francesa con champiñones y trozos de carne</p>
+        <button class="btn agregar" data-plato="La Mosteka" data-precio="14.90">Agregar S/14.90</button>
+      </div>
+  </div>
+</section>
+
+
+<!-- Promociones -->
+<section id="promos" class="promos">
+  <h2>🔥 Promociones del Mes</h2>
+  
+  <div class="promo-grid">
+    <div class="promo">
+      <h3>2x1 en Pastas los Martes</h3>
+      <p>¡Ven con un amigo y paga solo una pasta!</p>
+      <a href="AP2promo1.html" class="btn">Ver Promoción</a>
+    </div>
+
+    <div class="promo">
+      <h3>Combo Lunch</h3>
+      <p>Plato + bebida + postre a solo S/29.90</p>
+      <a href="promolunch.html" class="btn">Ver Promoción</a>
+    </div>
+  </div>
+</section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <p>📍 Jirón de La Unión 1075,Cercado de Lima</p>
+    <p>📞 926854477</p>
+    <p>✉️ contacto@lapasteka.com</p>
+    <br>
+    <a target="_blank" href="https://www.instagram.com/lapastekaperu/" class="btn">Síguenos en Instagram</a>
+    <a target="_blank" href="https://www.facebook.com/lapastekaperu/?locale=es_LA" class="btn">Síguenos en Facebook</a>
+  </section>
+
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <p>© 2025 La Pasteka | Todos los derechos reservados</p>
+    <nav aria-label="Navegación inferior">
+      <a href="AP2.html#menu">Menú</a> |
+      <a href="AP2promo1.html">Promociones</a> |
+      <a href="entregadpedido.html">Pedidos</a>
+    </nav>
+  </div>
+</footer>
+
+
+<script>
+  document.querySelectorAll('.agregar').forEach(boton => {
+    boton.addEventListener('click', () => {
+      window.location.href = 'entregadpedido.html';
+    });
+  });
+</script>
+
+<script src="js/cart.js" defer></script>
+
+</body>
+</html>

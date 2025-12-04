@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promoción 2x1 en Pastas</title>
+<link rel="stylesheet" href="cssAP/AP2.css">
+<link rel="stylesheet" href="cssAP/Ap2promo1.css">
+
+
+
+</head>
+<body>
+
+
+<header class="site-header" role="banner">
+  <div class="header-container">
+    <a href="AP2.html" class="brand" aria-label="La Pasteka - Página de inicio">
+      <img src="imagenes/logo.jpg" alt="Logo de La Pasteka" class="logo">
+      <div class="brand-text">
+        <h1>LA PASTEKA</h1>
+        <p class="tagline">Fast Food de Pastas Frescas</p>
+      </div>
+    </a>
+
+    <nav class="nav" role="navigation" aria-label="Menú principal">
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mainMenu">
+        ☰
+      </button>
+      <ul id="mainMenu" class="nav-list">
+        <li><a href="AP2.html">Inicio</a></li>
+        <li><a href="AP2.html#menu">Menú</a></li>
+        <li><a href="AP2promo1.html">Promociones</a></li>
+        <li><a href="promolunch.html">Lunch</a></li>
+        <li><a href="entregadpedido.html">Pedidos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+
+    <section class="promo-descripcion">
+        <h2>Detalles de la promoción</h2>
+        <p>
+            Disfruta de nuestras deliciosas pastas artesanales en esta promoción especial.
+            Elige entre las opciones: <strong>Spaghetti Bolognesa, Fettuccine Alfredo, Lasagna Tradicional</strong> o <strong>Penne al Pesto</strong>.
+            Válido todos los martes de 12:00 p.m. a 8:00 p.m.
+        </p>
+        <p><strong>Incluye:</strong>  con ajo + bebida natural + sonrisa garantizada 😋</p>
+    </section>
+
+    <section class="extras">
+        <h2>Agrega algo más a tu pedido</h2>
+<form id="formExtras">
+  <table>
+    <thead>
+      <tr>
+        <th>Extra</th>
+        <th>Descripción</th>
+        <th>Precio (S/.)</th>
+        <th>Seleccionar</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Queso parmesano extra</td>
+        <td>Espolvoreado fresco al servir</td>
+        <td>3.00</td>
+        <td><input type="checkbox" name="extras" value="Queso parmesano extra"></td>
+      </tr>
+      <tr>
+        <td>Pan de ajo adicional</td>
+        <td>2 unidades crocantes</td>
+        <td>4.00</td>
+        <td><input type="checkbox" name="extras" value="Pan de ajo adicional"></td>
+      </tr>
+      <tr>
+        <td>Bebida natural grande</td>
+        <td>Maracuyá o fresa</td>
+        <td>6.00</td>
+        <td><input type="checkbox" name="extras" value="Bebida natural grande"></td>
+      </tr>
+      <tr>
+        <td>Postre del día</td>
+        <td>Tiramisú o mousse de chocolate</td>
+        <td>8.00</td>
+        <td><input type="checkbox" name="extras" value="Postre del día"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <button type="submit" class="boton">Confirmar Pedido</button>
+</form>
+
+<script>
+  document.getElementById("formExtras").addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const seleccionados = Array.from(document.querySelectorAll('input[name="extras"]:checked'))
+                              .map(chk => chk.value);
+
+    if (seleccionados.length === 0) {
+      alert("Por favor, selecciona al menos un extra.");
+      return;
+    }
+
+    localStorage.setItem("extrasSeleccionados", JSON.stringify(seleccionados));
+
+    alert("Extras seleccionados: " + seleccionados.join(", "));
+    
+    window.location.href = "entregadpedido.html";
+  });
+</script>
+    </section>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <p>© 2025 La Pasteka | Todos los derechos reservados</p>
+    <nav aria-label="Navegación inferior">
+      <a href="AP2.html#menu">Menú</a> |
+      <a href="AP2promo1.html">Promociones</a> |
+      <a href="entregadpedido.html">Pedidos</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

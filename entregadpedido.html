@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedido - La Pasteka</title>
+  <link rel="stylesheet" href="cssAP/AP2.css">
+  <link rel="stylesheet" href="cssAP/entregadpedido.css">
+</head>
+
+
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-container">
+    <a href="AP2.html" class="brand" aria-label="La Pasteka - Página de inicio">
+      <img src="imagenes/logo.jpg" alt="Logo de La Pasteka" class="logo">
+      <div class="brand-text">
+        <h1>LA PASTEKA</h1>
+        <p class="tagline">Fast Food de Pastas Frescas</p>
+      </div>
+    </a>
+
+    <nav class="nav" role="navigation" aria-label="Menú principal">
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mainMenu">
+        ☰
+      </button>
+      <ul id="mainMenu" class="nav-list">
+        <li><a href="AP2.html">Inicio</a></li>
+        <li><a href="AP2.html#menu">Menú</a></li>
+        <li><a href="AP2promo1.html">Promociones</a></li>
+        <li><a href="promolunch.html">Lunch</a></li>
+        <li><a href="entregadpedido.html">Pedidos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+  <section class="contenedor">
+    <h2>Completa tu pedido</h2>
+
+<form class="formulario" id="formPedido" novalidate>
+  <h3>Datos del Cliente</h3>
+
+  <label for="nombre">Nombre completo:</label>
+  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required aria-required="true">
+
+  <label for="direccion">Dirección de envío:</label>
+  <input type="text" id="direccion" name="direccion" placeholder="Calle, número, distrito" required>
+
+  <label for="telefono">Teléfono:</label>
+  <input type="tel" id="telefono" name="telefono" placeholder="Ejemplo: 987654321" required pattern="[0-9]{9}">
+
+  <label for="correo">Correo electrónico:</label>
+  <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+
+  <h3>Método de Pago</h3>
+  <div class="metodo-pago">
+    <label><input type="radio" id="pago-tarjeta" name="pago" value="tarjeta" required> Tarjeta</label>
+    <label><input type="radio" id="pago-efectivo" name="pago" value="efectivo"> Efectivo</label>
+  </div>
+
+  <div class="info-tarjeta">
+    <label for="numero">Número de tarjeta:</label>
+    <input type="text" id="numero" placeholder="XXXX-XXXX-XXXX-XXXX">
+
+    <label for="vencimiento">Fecha de vencimiento:</label>
+    <input type="text" id="vencimiento" placeholder="MM/AA">
+
+    <label for="cvv">CVV:</label>
+    <input type="text" id="cvv" placeholder="XXX">
+  </div>
+
+  <button type="submit" class="btn">Confirmar Pedido</button>
+</form>
+
+<script src="js/form.js" defer></script>
+
+
+    <div class="whatsapp">
+      <p>¿Tienes dudas o deseas confirmar tu pedido?</p>
+      <a href="https://wa.me/51987654321?text=Hola%20quiero%20consultar%20mi%20pedido%20FastFood%20Express" target="_blank" class="btn-wsp">💬 Enviar mensaje por WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 FastFood Express - Todos los derechos reservados</p>
+    <a href="AP2.html#pedido" class="volver">⬅ Volver al Pedido</a>
+
+  </footer>
+</body>
+</html>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const extras = JSON.parse(localStorage.getItem("extrasSeleccionados")) || [];
+    if (extras.length > 0) {
+      const contenedor = document.createElement("div");
+      contenedor.innerHTML = "<h3>Extras seleccionados:</h3><ul>" +
+        extras.map(e => `<li>${e}</li>`).join("") + "</ul>";
+      document.querySelector(".contenedor").prepend(contenedor);
+    }
+  });
+</script>

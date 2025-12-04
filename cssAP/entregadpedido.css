@@ -1,0 +1,53 @@
+@import url('AP2.css');
+
+.formulario {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.formulario h3 {
+  color: #a82323;
+  margin-bottom: 1rem;
+}
+
+.formulario label {
+  display: block;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.formulario input,
+.formulario select {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 0.3rem;
+  font-size: 1rem;
+}
+
+.formulario .btn {
+  margin-top: 1.5rem;
+  width: 100%;
+  background: #a82323;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.formulario .btn:hover {
+  background: #b83636;
+}
+
+.metodo-pago {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}

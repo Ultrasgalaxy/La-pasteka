@@ -1,0 +1,140 @@
+body {
+  position: relative;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+  color: #fff; 
+  overflow-x: hidden;
+}
+
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("../imagenes/fondo1.jpg") no-repeat center center/cover;
+  opacity: 0.4;
+  z-index: -1;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf3;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #a82323;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.promo-descripcion {
+    text-align: center;
+    padding: 20px 10%;
+}
+
+.promo-descripcion h2 {
+    color: #a82323;
+}
+
+.extras {
+    padding: 30px 10%;
+    text-align: center;
+}
+
+.extras table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.extras th {
+    background-color: #a82323;
+    color: white;
+    padding: 12px;
+}
+
+.extras td {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+}
+
+.extras tr:hover {
+    background-color: #fff3e0;
+}
+
+.boton {
+    background-color: #a82323;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #a82323;
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.volver {
+    display: block;
+    color: #ffcc80;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+.volver:hover {
+    color: white;
+}
+
+
+.extra-queso {
+  background-image: url("../imagenes/imagen\ queso.jpg");
+}
+
+.extra-pan {
+  background-image: url("../imagenes/Pan\ al\ ajo.jpg");
+}
+
+.extra-bebida {
+  background-image: url("../imagenes/bebida.jpg");
+}
+
+.extra-postre {
+  background-image: url("../imagenes/postre.jpg");
+}
+
+.extras tr[class^="extra-"] {
+  background-size: cover;
+  background-position: center;
+  color: #222;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.8);
+}
+
+.extras td {
+  background-color: rgba(255, 255, 255, 0.75);
+}
